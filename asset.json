@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "paper-rag",
+  "title": "Rag paper",
+  "description": "Handmade rag paper from about 1800 for Blender and Cycles, with the lines of the mould, brown spots and dirty folds, and ink that sinks in and browns.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/paper-rag",
+  "tags": [
+    "1800s",
+    "antique",
+    "document",
+    "ink",
+    "letter",
+    "map",
+    "paper",
+    "writing"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
