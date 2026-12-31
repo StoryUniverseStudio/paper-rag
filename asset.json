@@ -1,25 +1,60 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "paper-rag",
   "title": "Rag paper",
   "description": "Handmade rag paper from about 1800 for Blender and Cycles, with the lines of the mould, brown spots and dirty folds, and ink that sinks in and browns.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/paper-rag",
-  "tags": [
-    "1800s",
-    "antique",
-    "document",
-    "ink",
-    "letter",
-    "map",
-    "paper",
-    "writing"
-  ],
+  "tags": ["1800s", "antique", "document", "ink", "letter", "map", "paper", "writing"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Ink on paper",
+        "kind": "node_group",
+        "file": "Rag paper.blend",
+        "settings": [
+          {"name": "Color", "type": "other"},
+          {"name": "Roughness", "type": "number", "unit": "factor", "default": 0.8, "min": 0.0, "max": 1.0},
+          {"name": "Normal", "type": "vector", "default": [0.0, 0.0, 0.0]},
+          {
+            "name": "Ink",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Where the ink is, and how much. 1 is a full stroke"
+          },
+          {"name": "Ink colour", "type": "other"},
+          {
+            "name": "Browning",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.25,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Iron gall ink starts nearly black, and turns brown over many years"
+          },
+          {
+            "name": "Bleed",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.35,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Softer edges, where the ink ran along the fibres"
+          }
+        ]
+      },
+      {"name": "New rag paper", "kind": "material", "file": "Rag paper.blend", "attributes": ["crease", "damp", "edge", "grime"]},
+      {"name": "Old rag paper", "kind": "material", "file": "Rag paper.blend", "attributes": ["crease", "damp", "edge", "grime"]},
+      {"name": "Rag paper", "kind": "material", "file": "Rag paper.blend", "attributes": ["crease", "damp", "edge", "grime"]},
+      {"name": "Smooth rag paper", "kind": "material", "file": "Rag paper.blend", "attributes": ["crease", "damp", "edge", "grime"]}
+    ]
   }
 }
